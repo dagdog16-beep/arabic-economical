@@ -95,3 +95,7 @@ MIT. Free and open source, like the rest of EveryMind.
 ## الرخصة
 
 MIT. مجانية ومفتوحة المصدر، كبقية EveryMind.
+
+## Pro version — $19
+
+Arabic Economical Pro compresses whole Arabic files and folders: [Gumroad](https://dagdog2.gumroad.com/l/arabic-economical-pro) · [Payhip](https://payhip.com/b/5Bgdt)
